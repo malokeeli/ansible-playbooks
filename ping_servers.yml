@@ -1,0 +1,7 @@
+---
+- name: Test connectivity to servers (Ping)
+  hosts: all
+  gather_facts: no
+  tasks:
+    - name: Ping servers
+      ping:
